@@ -1,6 +1,6 @@
 'use strict';
 
-// Local music and crystal bell are embedded so file:// needs no server or network.
+// Local music and the approved crystal-glass recording are embedded so file:// needs no server or network.
 class CardAudio {
   constructor() {
     this.enabled = false; // Background music is opt-in.
@@ -25,9 +25,9 @@ class CardAudio {
     this.effectsEnabled = true;
     this.duckVolume = 0.055;
     this.effectSettings = {
-      envelope: {buffer: 'christmasBell', volume: 0.30, duration: 3, tail: 0.4},
+      envelope: {buffer: 'christmasBell', volume: 0.30, duration: 4, tail: 0.4},
       ornament: {buffer: 'christmasBell', volume: 0.16, duration: 1.6, tail: 0.8},
-      letter: {buffer: 'christmasBell', volume: 0.30, duration: 3, tail: 0.4}
+      letter: {buffer: 'christmasBell', volume: 0.30, duration: 4, tail: 0.4}
     };
   }
 
