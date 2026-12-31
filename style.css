@@ -217,33 +217,33 @@ body.letter-view {isolation:isolate}
 
 /* Fit the desktop form, wish selection and tree to the window; keep the letter in natural document flow. */
 @media(min-width:761px){
- body:not(.intro-view):not(.letter-view) {height:100svh;display:flex;flex-direction:column}
- body:not(.intro-view):not(.letter-view) .header {width:100%;flex:0 0 auto;padding-top:6px;padding-bottom:6px}
- body:not(.intro-view):not(.letter-view) .brand-icon {font-size:32px;line-height:1}
- body:not(.intro-view):not(.letter-view) .sound {padding-top:7px;padding-bottom:7px}
- body:not(.intro-view):not(.letter-view) main {width:100%;min-height:0;flex:1 0 auto;display:flex;align-items:center;justify-content:center}
- body:not(.intro-view):not(.letter-view) footer {width:100%;flex:0 0 auto;padding-top:3px;padding-bottom:3px}
- body:not(.intro-view):not(.letter-view) .music-credit {width:100%;flex:0 0 auto;padding-bottom:6px;line-height:1.35}
- body:not(.intro-view):not(.letter-view) .journey {margin:6px auto;padding:16px 32px 18px}
- body:not(.intro-view):not(.letter-view) .progress {margin:10px 0 14px}
- body:not(.intro-view):not(.letter-view) .journey h2 {font-size:32px;margin:8px 0 10px}
- body:not(.intro-view):not(.letter-view) .subcopy {margin-bottom:15px}
- body:not(.intro-view):not(.letter-view) .fields {margin:16px 0;gap:20px}
- body:not(.intro-view):not(.letter-view) .field {gap:6px}
- body:not(.intro-view):not(.letter-view) .field input {padding:10px 12px}
- body:not(.intro-view):not(.letter-view) .gender-choice {margin-top:12px}
- body:not(.intro-view):not(.letter-view) .gender-options span {padding:8px 10px}
- body:not(.intro-view):not(.letter-view) .error {margin:6px 0;line-height:1.5}
- body:not(.intro-view):not(.letter-view) .privacy {margin-top:12px;margin-bottom:0}
- body:not(.intro-view):not(.letter-view) .primary,body:not(.intro-view):not(.letter-view) .secondary {padding-top:11px;padding-bottom:11px}
- body:not(.intro-view):not(.letter-view) .choices {gap:9px;margin-bottom:16px}
- body:not(.intro-view):not(.letter-view) .choice {padding:12px 14px}
- body:not(.intro-view):not(.letter-view) .tree-layout {grid-template-columns:minmax(0,1fr) minmax(245px,1fr);gap:24px}
- body:not(.intro-view):not(.letter-view) .tree {width:auto;height:min(510px,calc(100svh - 350px));max-width:100%;aspect-ratio:2/3}
- body:not(.intro-view):not(.letter-view) .tree-caption {margin:7px 0 0;font-size:9px}
- body:not(.intro-view):not(.letter-view) .ornament {width:clamp(34px,6.7svh,50px);height:clamp(34px,6.7svh,50px)}
- body:not(.intro-view):not(.letter-view) .ornament-info {padding:12px 8px}
- body:not(.intro-view):not(.letter-view) .ornament-info p {margin-bottom:16px}
+ body:not(.intro-view):where(:not(.letter-view)) {height:100svh;display:flex;flex-direction:column}
+ body:not(.intro-view):where(:not(.letter-view)) .header {width:100%;flex:0 0 auto;padding-top:6px;padding-bottom:6px}
+ body:not(.intro-view):where(:not(.letter-view)) .brand-icon {font-size:32px;line-height:1}
+ body:not(.intro-view):where(:not(.letter-view)) .sound {padding-top:7px;padding-bottom:7px}
+ body:not(.intro-view):where(:not(.letter-view)) main {width:100%;min-height:0;flex:1 0 auto;display:flex;align-items:center;justify-content:center}
+ body:not(.intro-view):where(:not(.letter-view)) footer {width:100%;flex:0 0 auto;padding-top:3px;padding-bottom:3px}
+ body:not(.intro-view):where(:not(.letter-view)) .music-credit {width:100%;flex:0 0 auto;padding-bottom:6px;line-height:1.35}
+ body:not(.intro-view):where(:not(.letter-view)) .journey {margin:6px auto;padding:16px 32px 18px}
+ body:not(.intro-view):where(:not(.letter-view)) .progress {margin:10px 0 14px}
+ body:not(.intro-view):where(:not(.letter-view)) .journey h2 {font-size:32px;margin:8px 0 10px}
+ body:not(.intro-view):where(:not(.letter-view)) .subcopy {margin-bottom:15px}
+ body:not(.intro-view):where(:not(.letter-view)) .fields {margin:16px 0;gap:20px}
+ body:not(.intro-view):where(:not(.letter-view)) .field {gap:6px}
+ body:not(.intro-view):where(:not(.letter-view)) .field input {padding:10px 12px}
+ body:not(.intro-view):where(:not(.letter-view)) .gender-choice {margin-top:12px}
+ body:not(.intro-view):where(:not(.letter-view)) .gender-options span {padding:8px 10px}
+ body:not(.intro-view):where(:not(.letter-view)) .error {margin:6px 0;line-height:1.5}
+ body:not(.intro-view):where(:not(.letter-view)) .privacy {margin-top:12px;margin-bottom:0}
+ body:not(.intro-view):where(:not(.letter-view)) .primary,body:not(.intro-view):where(:not(.letter-view)) .secondary {padding-top:11px;padding-bottom:11px}
+ body:not(.intro-view):where(:not(.letter-view)) .choices {gap:9px;margin-bottom:16px}
+ body:not(.intro-view):where(:not(.letter-view)) .choice {padding:12px 14px}
+ body:not(.intro-view):where(:not(.letter-view)) .tree-layout {grid-template-columns:minmax(0,1fr) minmax(245px,1fr);gap:24px}
+ body:not(.intro-view):where(:not(.letter-view)) .tree {width:auto;height:min(510px,calc(100svh - 350px));max-width:100%;aspect-ratio:2/3}
+ body:not(.intro-view):where(:not(.letter-view)) .tree-caption {margin:7px 0 0;font-size:9px}
+ body:not(.intro-view):where(:not(.letter-view)) .ornament {width:clamp(34px,6.7svh,50px);height:clamp(34px,6.7svh,50px)}
+ body:not(.intro-view):where(:not(.letter-view)) .ornament-info {padding:12px 8px}
+ body:not(.intro-view):where(:not(.letter-view)) .ornament-info p {margin-bottom:16px}
 }
 
 /* The desktop letter keeps its original typography and controls below, with the winter scene open on the right. */
